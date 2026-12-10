@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ABHI RESTAURANT — Modern luxury fine dining celebrating heirloom spices, warm hospitality, and timeless culinary craft.">
+    <title>ABHI RESTAURANT | Modern Luxury Fine Dining</title>
+
+    <!-- Google Fonts: Cormorant Garamond, Playfair Display, Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- =========================================================
+         NAVIGATION BAR (Sticky, Transparent over Hero)
+    ========================================================== -->
+    <header>
+        <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top luxury-navbar" aria-label="Primary Navigation">
+            <div class="container">
+                <a class="navbar-brand brand-logo" href="#home" aria-label="ABHI RESTAURANT Home">
+                    <span class="brand-monogram" aria-hidden="true">A</span>
+                    <span class="brand-wordmark">
+                        <span class="brand-title">ABHI</span>
+                        <span class="brand-subtitle">RESTAURANT</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler luxury-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="toggler-line"></span>
+                    <span class="toggler-line"></span>
+                    <span class="toggler-line"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-links-list">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="nav-cta-wrap">
+                        <a href="#contact" class="btn btn-champagne btn-nav-reserve">
+                            Reserve a Table
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- =========================================================
+             SECTION 01 — HERO SECTION
+        ========================================================== -->
+        <section id="home" class="hero-section d-flex align-items-center">
+            <div class="hero-bg-media" aria-hidden="true"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <div class="container position-relative z-2">
+                <div class="row justify-content-center text-center">
+                    <div class="col-xl-9 col-lg-10">
+                        <div class="hero-content">
+                            <p class="hero-eyebrow hero-animate" style="--delay: 0.1s;">
+                                <span class="eyebrow-line"></span>
+                                Modern Luxury Fine Dining
+                                <span class="eyebrow-line"></span>
+                            </p>
+
+                            <h1 class="hero-headline hero-animate" style="--delay: 0.25s;">
+                                Where Every Bite <span class="decorative-italic">Tells a Story.</span>
+                            </h1>
+
+                            <p class="hero-subtext mx-auto hero-animate" style="--delay: 0.4s;">
+                                An intimate celebration of heirloom spices, open-fire culinary mastery, and timeless hospitality—crafted to turn every evening into an unforgettable gastronomic ritual.
+                            </p>
+
+                            <div class="hero-actions d-flex flex-wrap justify-content-center gap-3 hero-animate" style="--delay: 0.55s;">
+                                <a href="#menu" class="btn btn-champagne btn-lg">
+                                    Explore Menu <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+                                </a>
+                                <a href="#contact" class="btn btn-outline-ivory btn-lg">
+                                    Reserve a Table
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down to Our Story">
+                <span class="scroll-label">Scroll to Discover</span>
+                <span class="scroll-track" aria-hidden="true">
+                    <span class="scroll-dot"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- =========================================================
+             SECTION 02 — ABOUT ABHI
+        ========================================================== -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <!-- Editorial Photography Column -->
+                    <div class="col-lg-6 reveal-on-scroll">
+                        <div class="about-image-frame">
+                            <div class="frame-border-accent" aria-hidden="true"></div>
+                            <div class="about-img-wrapper">
+                                <img src="assets/images/about-dining.jpg" alt="Chef delicately plating a fine dining dish by candlelight at ABHI RESTAURANT" class="img-fluid about-img" loading="lazy">
+                            </div>
+                            <div class="about-floating-caption">
+                                <span class="caption-year">EST. 2016</span>
+                                <span class="caption-text">Artisanal Heritage &amp; Contemporary Craft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Editorial Copy Column -->
+                    <div class="col-lg-6 reveal-on-scroll" style="--reveal-delay: 0.15s;">
+                        <div class="about-editorial-content ps-lg-4">
+                            <span class="section-label">
+                                <span class="label-ornament" aria-hidden="true">◆</span> OUR STORY
+                            </span>
+
+                            <h2 class="section-heading text-espresso mt-2 mb-4">
+                                A Passion for Taste.<br>
+                                <span class="decorative-italic text-burgundy">A Love for Experience.</span>
+                            </h2>
+
+                            <p class="lead-editorial mb-4">
+                                Born from a reverence for royal Indian kitchens and modern culinary precision, <strong>ABHI RESTAURANT</strong> invites you into a sanctuary where fragrance, warmth, and artistry converge.
+                            </p>
+
+                            <p class="body-editorial mb-4">
+                                Every dish begins before dawn—with hand-roasted whole spices, single-origin saffron, farm-harvested produce, and slow-simmered reductions over glowing charcoal. Our hosts orchestrate each evening with unhurried grace, ensuring you feel both cherished and transported from the first pour to the final sweet course.
+                            </p>
+
+                            <div class="about-pillars row g-3 mb-4 pb-2">
+                                <div class="col-sm-6">
+                                    <div class="pillar-mini">
+                                        <i class="bi bi-award text-champagne" aria-hidden="true"></i>
+                                        <div>
+                                            <h3 class="pillar-mini-title">Heirloom Sourcing</h3>
+                                            <p class="pillar-mini-desc">Seasonal, small-batch botanicals and estate spices.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="pillar-mini">
+                                        <i class="bi bi-fire text-champagne" aria-hidden="true"></i>
+                                        <div>
+                                            <h3 class="pillar-mini-title">Slow-Crafted Mastery</h3>
+                                            <p class="pillar-mini-desc">24-hour reductions and clay-tandoor finesse.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-espresso" data-bs-toggle="modal" data-bs-target="#storyModal">
+                                Discover Our Story <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 03 — SIGNATURE MENU
+        ========================================================== -->
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="row justify-content-center text-center mb-5 reveal-on-scroll">
+                    <div class="col-lg-8">
+                        <span class="section-label text-champagne">
+                            <span class="label-ornament" aria-hidden="true">◆</span> CULINARY REPERTOIRE
+                        </span>
+                        <h2 class="section-heading text-ivory mt-2 mb-3">
+                            Discover Our <span class="decorative-italic text-champagne">Signature Flavours</span>
+                        </h2>
+                        <p class="section-subtitle text-cream mx-auto">
+                            Each plate is composed as a balanced dialogue between smoky tandoor depth, velvety gravies, and delicate botanical finishes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Menu Filter Controls -->
+                <div class="menu-filter-bar d-flex flex-wrap justify-content-center gap-2 mb-5 reveal-on-scroll" role="tablist" aria-label="Filter Signature Dishes">
+                    <button type="button" class="btn menu-filter-btn active" data-filter="all">All Signatures</button>
+                    <button type="button" class="btn menu-filter-btn" data-filter="starters">Starters &amp; Grill</button>
+                    <button type="button" class="btn menu-filter-btn" data-filter="mains">Royal Mains</button>
+                    <button type="button" class="btn menu-filter-btn" data-filter="desserts">Dessert</button>
+                </div>
+
+                <!-- 6 Signature Dish Cards Grid -->
+                <div class="row g-4" id="menuGrid">
+                    <!-- Dish 01: Paneer Tikka -->
+                    <div class="col-lg-4 col-md-6 menu-card-col reveal-on-scroll" data-category="starters">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-media">
+                                <img src="assets/images/dish-paneer-tikka.jpg" alt="Char-grilled Paneer Tikka with emerald mint emulsion and saffron oil" class="menu-card-img" loading="lazy">
+                                <span class="dish-badge badge-gold">Chef's Choice</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                                    <h3 class="dish-title">Paneer Tikka</h3>
+                                    <span class="dish-price">$22</span>
+                                </div>
+                                <p class="dish-desc">
+                                    Artisanal cottage cheese marinated in saffron-hung curd and Kashmiri chilli, char-seared over embers with mint-coriander emulsion and pickled shallots.
+                                </p>
+                                <div class="dish-meta">
+                                    <span><i class="bi bi-stars text-champagne me-1" aria-hidden="true"></i> Vegetarian • Clay Tandoor</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Dish 02: Dal Makhani -->
+                    <div class="col-lg-4 col-md-6 menu-card-col reveal-on-scroll" data-category="mains" style="--reveal-delay: 0.08s;">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-media">
+                                <img src="assets/images/dish-dal-makhani.jpg" alt="Slow-simmered Dal Makhani with cultured cream swirl and garlic naan" class="menu-card-img" loading="lazy">
+                                <span class="dish-badge badge-burgundy">24-Hr Simmered</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                                    <h3 class="dish-title">Dal Makhani</h3>
+                                    <span class="dish-price">$24</span>
+                                </div>
+                                <p class="dish-desc">
+                                    Heirloom black urad lentils slow-braised overnight over gentle charcoal with heirloom tomato reduction, cultured white butter, and kasuri methi.
+                                </p>
+                                <div class="dish-meta">
+                                    <span><i class="bi bi-fire text-champagne me-1" aria-hidden="true"></i> House Classic • Garlic Naan</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Dish 03: Veg Biryani -->
+                    <div class="col-lg-4 col-md-6 menu-card-col reveal-on-scroll" data-category="mains" style="--reveal-delay: 0.16s;">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-media">
+                                <img src="assets/images/dish-veg-biryani.jpg" alt="Fragrant Veg Biryani in brass-rimmed pot with crispy shallots, cashews, and raita" class="menu-card-img" loading="lazy">
+                                <span class="dish-badge badge-gold">Royal Dum</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                                    <h3 class="dish-title">Veg Biryani</h3>
+                                    <span class="dish-price">$26</span>
+                                </div>
+                                <p class="dish-desc">
+                                    Aged basmati layered with seasonal root vegetables, roasted cashews, rosewater, and saffron threads—sealed in pastry and served with mint raita.
+                                </p>
+                                <div class="dish-meta">
+                                    <span><i class="bi bi-gem text-champagne me-1" aria-hidden="true"></i> Saffron Infused • Slow Dum</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Dish 04: Butter Chicken -->
+                    <div class="col-lg-4 col-md-6 menu-card-col reveal-on-scroll" data-category="mains">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-media">
+                                <img src="assets/images/dish-butter-chicken.jpg" alt="Velvety Butter Chicken in matte black stoneware bowl with flaky lachha paratha" class="menu-card-img" loading="lazy">
+                                <span class="dish-badge badge-burgundy">House Signature</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                                    <h3 class="dish-title">Butter Chicken</h3>
+                                    <span class="dish-price">$29</span>
+                                </div>
+                                <p class="dish-desc">
+                                    Smoked tandoori chicken morsels folded into a silky vine-ripened tomato, fenugreek, and Normandy butter velouté, paired with crisp lachha paratha.
+                                </p>
+                                <div class="dish-meta">
+                                    <span><i class="bi bi-award text-champagne me-1" aria-hidden="true"></i> Guest Favourite • Artisanal Bread</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Dish 05: Tandoori Platter -->
+                    <div class="col-lg-4 col-md-6 menu-card-col reveal-on-scroll" data-category="starters" style="--reveal-delay: 0.08s;">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-media">
+                                <img src="assets/images/dish-tandoori-platter.jpg" alt="Grand Tandoori Platter on slate and brass tray with seekh kebabs, tiger prawns, and charred broccoli" class="menu-card-img" loading="lazy">
+                                <span class="dish-badge badge-gold">Chef's Recommendation</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                                    <h3 class="dish-title">Tandoori Platter</h3>
+                                    <span class="dish-price">$42</span>
+                                </div>
+                                <p class="dish-desc">
+                                    A grand tasting assortment of spiced lamb seekh, saffron chicken tikka, charred malai broccoli, and smoky jumbo prawns with emerald herb chutney.
+                                </p>
+                                <div class="dish-meta">
+                                    <span><i class="bi bi-people text-champagne me-1" aria-hidden="true"></i> Ideal for Sharing • Charcoal Grill</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Dish 06: Signature Dessert -->
+                    <div class="col-lg-4 col-md-6 menu-card-col reveal-on-scroll" data-category="desserts" style="--reveal-delay: 0.16s;">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-media">
+                                <img src="assets/images/dish-signature-dessert.jpg" alt="Signature Saffron and Pistachio Kulfi Tart adorned with 24k edible gold leaf" class="menu-card-img" loading="lazy">
+                                <span class="dish-badge badge-burgundy">Chef's Creation</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-baseline gap-2 mb-2">
+                                    <h3 class="dish-title">Signature Dessert</h3>
+                                    <span class="dish-price">$18</span>
+                                </div>
+                                <p class="dish-desc">
+                                    Saffron &amp; Pistachio Kulfi Tart crowned with caramelized cardamom quenelle, Iranian pistachio praline, damask rose petals, and 24k edible gold leaf.
+                                </p>
+                                <div class="dish-meta">
+                                    <span><i class="bi bi-flower1 text-champagne me-1" aria-hidden="true"></i> Patisserie • Gold Leaf Finish</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Explore Full Menu CTA -->
+                <div class="text-center mt-5 pt-2 reveal-on-scroll">
+                    <button type="button" class="btn btn-outline-champagne btn-lg" data-bs-toggle="modal" data-bs-target="#fullMenuModal">
+                        Explore Full Menu <i class="bi bi-journal-richtext ms-2" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 04 — DINING EXPERIENCE
+        ========================================================== -->
+        <section id="experience" class="experience-section position-relative overflow-hidden">
+            <div class="experience-bg-media" aria-hidden="true"></div>
+            <div class="experience-overlay" aria-hidden="true"></div>
+
+            <div class="container position-relative z-2 section-padding">
+                <div class="row justify-content-center text-center mb-5 reveal-on-scroll">
+                    <div class="col-lg-9">
+                        <span class="section-label text-champagne">
+                            <span class="label-ornament" aria-hidden="true">◆</span> THE ATMOSPHERE
+                        </span>
+                        <h2 class="section-heading text-ivory mt-2 mb-4">
+                            More Than Dining.<br>
+                            <span class="decorative-italic text-champagne">It's an Experience.</span>
+                        </h2>
+                        <p class="experience-lead mx-auto">
+                            Beneath warm coffered ceilings, walnut arches, and velvet-draped alcoves, every detail at ABHI is choreographed for quiet luxury—soft candlelight, curated acoustics, and intuitive table service that lets the evening unfold effortlessly.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Three Experience Highlights -->
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-4 reveal-on-scroll">
+                        <div class="experience-card h-100">
+                            <div class="exp-number" aria-hidden="true">01</div>
+                            <div class="exp-icon-wrap">
+                                <i class="bi bi-lamp" aria-hidden="true"></i>
+                            </div>
+                            <h3 class="exp-title">Elegant Ambience</h3>
+                            <p class="exp-desc">
+                                Hand-carved walnut paneling, deep burgundy velvet banquettes, and warm brass luminaires bathe every table in an intimate, flattering glow.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 reveal-on-scroll" style="--reveal-delay: 0.12s;">
+                        <div class="experience-card h-100">
+                            <div class="exp-number" aria-hidden="true">02</div>
+                            <div class="exp-icon-wrap">
+                                <i class="bi bi-heart" aria-hidden="true"></i>
+                            </div>
+                            <h3 class="exp-title">Exceptional Hospitality</h3>
+                            <p class="exp-desc">
+                                Rooted in timeless warmth, our sommeliers and dining captains anticipate every preference—from private celebrations to bespoke tasting pairings.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 reveal-on-scroll" style="--reveal-delay: 0.24s;">
+                        <div class="experience-card h-100">
+                            <div class="exp-number" aria-hidden="true">03</div>
+                            <div class="exp-icon-wrap">
+                                <i class="bi bi-stars" aria-hidden="true"></i>
+                            </div>
+                            <h3 class="exp-title">Memorable Flavours</h3>
+                            <p class="exp-desc">
+                                Bold ancestral spice profiles balanced with refined contemporary technique create unforgettable plates that linger long after the final course.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 05 — CHEF'S SPECIAL
+        ========================================================== -->
+        <section id="chefs-special" class="special-section section-padding">
+            <div class="container">
+                <!-- Header -->
+                <div class="row justify-content-center text-center mb-5 reveal-on-scroll">
+                    <div class="col-lg-8">
+                        <span class="section-label">
+                            <span class="label-ornament" aria-hidden="true">◆</span> CHEF'S TABLE FEATURE
+                        </span>
+                        <h2 class="section-heading text-espresso mt-2">
+                            Crafted with Passion, <span class="decorative-italic text-burgundy">Served with Love.</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Asymmetric Editorial Feature Box -->
+                <div class="special-showcase reveal-on-scroll">
+                    <div class="row g-0 align-items-stretch">
+                        <!-- Featured Photography -->
+                        <div class="col-lg-7">
+                            <div class="special-media-wrap h-100">
+                                <img src="assets/images/chefs-special.jpg" alt="Raan-e-Abhi spice-crusted lamb rack with saffron jus and 24k gold leaf" class="special-img" loading="lazy">
+                                <div class="special-price-tag">
+                                    <span class="tag-label">Tasting Plate</span>
+                                    <span class="tag-value">$48</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Editorial Details -->
+                        <div class="col-lg-5">
+                            <div class="special-content h-100 d-flex flex-column justify-content-center">
+                                <div class="chef-rec-badge mb-3">
+                                    <i class="bi bi-award-fill me-2" aria-hidden="true"></i> Chef's Recommendation
+                                </div>
+
+                                <h3 class="special-dish-name mb-2">
+                                    Raan-e-Abhi
+                                </h3>
+                                <p class="special-dish-subtitle mb-4">
+                                    Spice-Crusted Heritage Lamb Rack &amp; Saffron-Cardamom Jus
+                                </p>
+
+                                <p class="special-dish-desc mb-4">
+                                    Prime pasture-raised lamb rack marinated for 36 hours in stone-ground Tellicherry pepper, green cardamom, and charred garlic, seared to rosy perfection and garnished with caramelized heirloom carrots, crispy shallots, and 24k gold leaf.
+                                </p>
+
+                                <div class="special-notes mb-4">
+                                    <div class="note-row">
+                                        <span class="note-key">Aroma &amp; Finish</span>
+                                        <span class="note-val">Smoked Mace, Saffron &amp; Clove Jus</span>
+                                    </div>
+                                    <div class="note-row">
+                                        <span class="note-key">Recommended Pairing</span>
+                                        <span class="note-val">Aged Syrah or Spiced Tamarind Negroni</span>
+                                    </div>
+                                    <div class="note-row">
+                                        <span class="note-key">Availability</span>
+                                        <span class="note-val">Limited Nightly Preparation</span>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex flex-wrap gap-3">
+                                    <button type="button" class="btn btn-champagne" data-bs-toggle="modal" data-bs-target="#chefSpecialModal">
+                                        Discover More <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 06 — TABLE RESERVATION & CONTACT
+        ========================================================== -->
+        <section id="contact" class="reservation-section section-padding">
+            <div class="container">
+                <div class="row justify-content-center text-center mb-5 reveal-on-scroll">
+                    <div class="col-lg-8">
+                        <span class="section-label text-champagne">
+                            <span class="label-ornament" aria-hidden="true">◆</span> PRIVATE DINING &amp; BOOKINGS
+                        </span>
+                        <h2 class="section-heading text-ivory mt-2 mb-3">
+                            Your Table <span class="decorative-italic text-champagne">Is Waiting.</span>
+                        </h2>
+                        <p class="section-subtitle text-cream mx-auto">
+                            Reserve an intimate candlelit table, celebrate a milestone, or inquire about our private dining alcove.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-4 g-lg-5 align-items-stretch">
+                    <!-- Left Column: Restaurant Contact & Hours -->
+                    <div class="col-lg-5 reveal-on-scroll">
+                        <div class="contact-info-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <h3 class="contact-card-title mb-2">Visit ABHI RESTAURANT</h3>
+                                <p class="contact-card-intro mb-4">
+                                    Our concierge team welcomes reservation requests for dinner service, weekend tasting menus, and curated group gatherings.
+                                </p>
+
+                                <ul class="list-unstyled contact-details-list mb-4">
+                                    <li class="contact-item">
+                                        <span class="contact-icon"><i class="bi bi-geo-alt" aria-hidden="true"></i></span>
+                                        <div>
+                                            <span class="contact-label">Location</span>
+                                            <!-- EDITABLE PLACEHOLDER: Replace with your actual restaurant street address -->
+                                            <span class="contact-value">18 Heritage Promenade, Culinary Quarter<br><small class="placeholder-note">[Editable Address Placeholder — Update City &amp; Postal Code]</small></span>
+                                        </div>
+                                    </li>
+
+                                    <li class="contact-item">
+                                        <span class="contact-icon"><i class="bi bi-telephone" aria-hidden="true"></i></span>
+                                        <div>
+                                            <span class="contact-label">Concierge Phone</span>
+                                            <!-- EDITABLE PLACEHOLDER: Replace with your actual contact phone number -->
+                                            <a href="tel:+15550192834" class="contact-value contact-link">+1 (555) 019-2834</a>
+                                            <small class="d-block placeholder-note">[Editable Phone Placeholder]</small>
+                                        </div>
+                                    </li>
+
+                                    <li class="contact-item">
+                                        <span class="contact-icon"><i class="bi bi-envelope" aria-hidden="true"></i></span>
+                                        <div>
+                                            <span class="contact-label">Reservations Email</span>
+                                            <!-- EDITABLE PLACEHOLDER: Replace with your actual email address -->
+                                            <a href="mailto:hello@abhirestaurant.com" class="contact-value contact-link">hello@abhirestaurant.com</a>
+                                            <small class="d-block placeholder-note">[Editable Email Placeholder]</small>
+                                        </div>
+                                    </li>
+
+                                    <li class="contact-item">
+                                        <span class="contact-icon"><i class="bi bi-clock" aria-hidden="true"></i></span>
+                                        <div>
+                                            <span class="contact-label">Opening Hours</span>
+                                            <span class="contact-value">
+                                                Tue – Thu: 5:30 PM – 10:30 PM<br>
+                                                Fri – Sun: 12:30 PM – 3:00 PM &amp; 5:30 PM – 11:30 PM<br>
+                                                Monday: Closed for Culinary Prep
+                                            </span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="contact-social-wrap pt-3">
+                                <span class="contact-label d-block mb-3">Follow Our Culinary Journey</span>
+                                <div class="social-links-row d-flex gap-3">
+                                    <a href="#contact" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                                    <a href="#contact" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                                    <a href="#contact" class="social-icon-btn" aria-label="Twitter X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+                                    <a href="#contact" class="social-icon-btn" aria-label="WhatsApp Concierge"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Frontend Reservation Form -->
+                    <div class="col-lg-7 reveal-on-scroll" style="--reveal-delay: 0.12s;">
+                        <div class="reservation-form-card h-100">
+                            <h3 class="form-card-title mb-1">Reserve Your Table</h3>
+                            <p class="form-card-subtitle mb-4">Complete your booking details below for instant table request confirmation.</p>
+
+                            <!-- Success Feedback Banner (Shown upon valid form submission) -->
+                            <div id="reservationSuccess" class="reservation-success-box d-none" role="status" aria-live="polite">
+                                <div class="success-icon mb-3">
+                                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                                </div>
+                                <h4 class="success-heading mb-2">Reservation Request Confirmed</h4>
+                                <p class="success-message mb-3" id="successDetailsText"></p>
+                                <div class="booking-ref-pill mb-4">
+                                    Reference Code: <strong id="bookingRefCode">ABHI-8421</strong>
+                                </div>
+                                <button type="button" id="newReservationBtn" class="btn btn-outline-champagne btn-sm">
+                                    Make Another Reservation
+                                </button>
+                            </div>
+
+                            <!-- Bootstrap Form with Custom + Native Validation -->
+                            <form id="reservationForm" class="needs-validation" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="guestName" class="form-label luxury-label">Full Name <span class="text-champagne">*</span></label>
+                                        <input type="text" class="form-control luxury-input" id="guestName" name="guestName" placeholder="e.g. Aarav Mehta" required minlength="2">
+                                        <div class="invalid-feedback">Please enter your full name.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="guestEmail" class="form-label luxury-label">Email Address <span class="text-champagne">*</span></label>
+                                        <input type="email" class="form-control luxury-input" id="guestEmail" name="guestEmail" placeholder="you@example.com" required>
+                                        <div class="invalid-feedback">Please provide a valid email address.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="guestPhone" class="form-label luxury-label">Phone Number <span class="text-champagne">*</span></label>
+                                        <input type="tel" class="form-control luxury-input" id="guestPhone" name="guestPhone" placeholder="+1 (555) 000-0000" required pattern="[0-9+\-\s\(\)]{7,20}">
+                                        <div class="invalid-feedback">Please enter a valid contact phone number.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="guestCount" class="form-label luxury-label">Number of Guests <span class="text-champagne">*</span></label>
+                                        <select class="form-select luxury-input" id="guestCount" name="guestCount" required>
+                                            <option value="" selected disabled>Select party size</option>
+                                            <option value="1 Guest">1 Guest</option>
+                                            <option value="2 Guests">2 Guests (Intimate Table)</option>
+                                            <option value="3 Guests">3 Guests</option>
+                                            <option value="4 Guests">4 Guests</option>
+                                            <option value="5 Guests">5 Guests</option>
+                                            <option value="6 Guests">6 Guests</option>
+                                            <option value="7–10 Guests (Private Booth)">7–10 Guests (Private Booth)</option>
+                                        </select>
+                                        <div class="invalid-feedback">Please select the number of guests.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="reservationDate" class="form-label luxury-label">Reservation Date <span class="text-champagne">*</span></label>
+                                        <input type="date" class="form-control luxury-input" id="reservationDate" name="reservationDate" required>
+                                        <div class="invalid-feedback">Please choose a valid upcoming date.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="reservationTime" class="form-label luxury-label">Reservation Time <span class="text-champagne">*</span></label>
+                                        <select class="form-select luxury-input" id="reservationTime" name="reservationTime" required>
+                                            <option value="" selected disabled>Select preferred seating</option>
+                                            <option value="12:30 PM (Lunch)">12:30 PM — Lunch Seating (Fri–Sun)</option>
+                                            <option value="1:45 PM (Lunch)">1:45 PM — Lunch Seating (Fri–Sun)</option>
+                                            <option value="5:30 PM (Early Dinner)">5:30 PM — Early Evening</option>
+                                            <option value="7:00 PM (Prime Dinner)">7:00 PM — Prime Candlelight</option>
+                                            <option value="8:15 PM (Prime Dinner)">8:15 PM — Prime Candlelight</option>
+                                            <option value="9:30 PM (Late Supper)">9:30 PM — Late Evening Supper</option>
+                                        </select>
+                                        <div class="invalid-feedback">Please select a seating time.</div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="specialRequests" class="form-label luxury-label">Special Requests <span class="text-muted-cream">(Optional)</span></label>
+                                        <textarea class="form-control luxury-input" id="specialRequests" name="specialRequests" rows="3" placeholder="Dietary preferences, anniversary celebration, sommelier pairing, or velvet booth preference..."></textarea>
+                                    </div>
+
+                                    <div class="col-12 mt-4">
+                                        <button type="submit" class="btn btn-champagne btn-lg w-100 py-3">
+                                            Confirm Reservation <i class="bi bi-calendar2-check ms-2" aria-hidden="true"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         SECTION 07 — PREMIUM FOOTER
+    ========================================================== -->
+    <footer class="luxury-footer">
+        <div class="container">
+            <div class="row g-4 g-lg-5 pb-5 footer-top-grid">
+                <!-- Brand Column -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="brand-logo footer-brand mb-3 d-inline-flex" href="#home">
+                        <span class="brand-monogram" aria-hidden="true">A</span>
+                        <span class="brand-wordmark">
+                            <span class="brand-title">ABHI</span>
+                            <span class="brand-subtitle">RESTAURANT</span>
+                        </span>
+                    </a>
+                    <p class="footer-brand-desc mt-2 mb-4">
+                        Modern luxury fine dining celebrating ancestral Indian flavours, open-fire craftsmanship, and unforgettable evening hospitality.
+                    </p>
+                    <div class="social-links-row d-flex gap-2">
+                        <a href="#contact" class="social-icon-btn social-sm" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#contact" class="social-icon-btn social-sm" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#contact" class="social-icon-btn social-sm" aria-label="Twitter X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+                        <a href="#contact" class="social-icon-btn social-sm" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div class="col-lg-2 col-md-6">
+                    <h3 class="footer-heading">Explore</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#menu">Signature Menu</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#chefs-special">Chef's Special</a></li>
+                        <li><a href="#contact">Reservations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="list-unstyled footer-contact-list">
+                        <li>
+                            <i class="bi bi-geo-alt text-champagne" aria-hidden="true"></i>
+                            <span>18 Heritage Promenade, Culinary Quarter (Editable Address)</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone text-champagne" aria-hidden="true"></i>
+                            <a href="tel:+15550192834">+1 (555) 019-2834</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope text-champagne" aria-hidden="true"></i>
+                            <a href="mailto:hello@abhirestaurant.com">hello@abhirestaurant.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Opening Hours -->
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="footer-heading">Opening Hours</h3>
+                    <ul class="list-unstyled footer-hours-list">
+                        <li>
+                            <span class="hours-day">Tue – Thu</span>
+                            <span class="hours-time">5:30 PM – 10:30 PM</span>
+                        </li>
+                        <li>
+                            <span class="hours-day">Fri – Sun (Lunch)</span>
+                            <span class="hours-time">12:30 PM – 3:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="hours-day">Fri – Sun (Dinner)</span>
+                            <span class="hours-time">5:30 PM – 11:30 PM</span>
+                        </li>
+                        <li>
+                            <span class="hours-day">Monday</span>
+                            <span class="hours-time text-champagne">Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright Bar -->
+            <div class="footer-bottom py-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <p class="mb-0 footer-copyright">
+                    &copy; <span id="currentYear">2026</span> <strong>ABHI RESTAURANT</strong>. All Rights Reserved.
+                </p>
+                <p class="mb-0 footer-tagline">
+                    Crafted for Fine Dining Excellence
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         MODALS (Our Story, Full Menu, Chef's Special Details)
+    ========================================================== -->
+
+    <!-- Modal 1: Discover Our Story -->
+    <div class="modal fade luxury-modal" id="storyModal" tabindex="-1" aria-labelledby="storyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-eyebrow">OUR CULINARY HERITAGE</span>
+                        <h3 class="modal-title" id="storyModalLabel">The Philosophy of ABHI RESTAURANT</h3>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-3">
+                        Founded with the belief that fine dining should stir memory as deeply as it delights the palate, <strong>ABHI RESTAURANT</strong> brings together classical regional Indian recipes and contemporary plating sensibilities.
+                    </p>
+                    <p class="mb-4">
+                        Our spice library is roasted and stone-milled in-house daily—preserving volatile essential oils from Malabar black pepper, Kashmiri Pampore saffron, and single-estate cardamom. Paired with custom-built charcoal tandoors and attentive table hospitality, every course celebrates patience, balance, and soul.
+                    </p>
+                    <div class="row g-3 modal-highlights">
+                        <div class="col-md-4">
+                            <div class="modal-stat-box">
+                                <span class="stat-num">36 hrs</span>
+                                <span class="stat-label">Slow Marinades &amp; Reductions</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="modal-stat-box">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">In-House Ground Spice Blends</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="modal-stat-box">
+                                <span class="stat-num">Private</span>
+                                <span class="stat-label">Candlelit Dining Alcoves</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-ivory" data-bs-dismiss="modal">Close</button>
+                    <a href="#contact" class="btn btn-champagne modal-jump-btn" data-bs-dismiss="modal">Reserve Your Evening</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Explore Full Menu -->
+    <div class="modal fade luxury-modal" id="fullMenuModal" tabindex="-1" aria-labelledby="fullMenuModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-eyebrow">SEASONAL TASTING &amp; À LA CARTE</span>
+                        <h3 class="modal-title" id="fullMenuModalLabel">ABHI Full Dining Menu</h3>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="full-menu-cat">Small Plates &amp; Tandoor</h4>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Char-Grilled Paneer Tikka</strong><span>$22</span></div>
+                                <p>Saffron curd marinade, mint-coriander emulsion, pickled pearl shallots.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Grand Tandoori Platter</strong><span>$42</span></div>
+                                <p>Lamb seekh, chicken tikka, malai broccoli, smoky jumbo prawns, herb chutney.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Truffle Mushroom Galouti</strong><span>$21</span></div>
+                                <p>Melt-in-mouth smoked wild mushroom medallions on saffron ulte-tawe paratha.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Tandoori Malai Sea Scallops</strong><span>$28</span></div>
+                                <p>Spiced coconut foam, curry leaf oil, micro-herb salad.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <h4 class="full-menu-cat">Signature Mains &amp; Biryani</h4>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Raan-e-Abhi (Chef's Special)</strong><span>$48</span></div>
+                                <p>36-hour spiced herb-crusted lamb rack, saffron-cardamom jus, 24k gold leaf.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Old Delhi Butter Chicken</strong><span>$29</span></div>
+                                <p>Charred chicken tikka, velvety tomato-fenugreek gravy, flaky lachha paratha.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>24-Hour Dal Makhani</strong><span>$24</span></div>
+                                <p>Charcoal-simmered black lentils, cultured white butter, crispy garlic naan.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Royal Subz Dum Biryani</strong><span>$26</span></div>
+                                <p>Aged basmati, roasted cashews, rosewater, saffron, burhani mint raita.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <h4 class="full-menu-cat">Artisanal Breads &amp; Sides</h4>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Black Garlic &amp; Butter Naan</strong><span>$7</span></div>
+                                <p>Blistered clay-oven leavened bread brushed with cultured herb butter.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Flaky Lachha Paratha</strong><span>$7</span></div>
+                                <p>Multi-layered whole wheat crisped with clarified ghee.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <h4 class="full-menu-cat">Patisserie &amp; Craft Elixirs</h4>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Saffron &amp; Pistachio Kulfi Tart</strong><span>$18</span></div>
+                                <p>Caramelized cardamom mousse, rose petals, Iranian pistachios, 24k gold leaf.</p>
+                            </div>
+                            <div class="full-menu-item">
+                                <div class="d-flex justify-content-between"><strong>Smoked Cardamom Old Fashioned</strong><span>$19</span></div>
+                                <p>Small-batch bourbon, jaggery bitters, torched green cardamom pod.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-ivory" data-bs-dismiss="modal">Close</button>
+                    <a href="#contact" class="btn btn-champagne modal-jump-btn" data-bs-dismiss="modal">Book a Table</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Chef's Special Discover More -->
+    <div class="modal fade luxury-modal" id="chefSpecialModal" tabindex="-1" aria-labelledby="chefSpecialModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-eyebrow">CHEF'S RECOMMENDATION • LIMITED NIGHTLY</span>
+                        <h3 class="modal-title" id="chefSpecialModalLabel">Raan-e-Abhi — Tasting Notes</h3>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-3">
+                        Inspired by royal banquet roasts and refined through modern sous-vide and wood-ember searing, <strong>Raan-e-Abhi</strong> is our kitchen's flagship expression of patience and precision.
+                    </p>
+                    <ul class="list-unstyled chef-modal-list mb-4">
+                        <li><i class="bi bi-check2 text-champagne me-2" aria-hidden="true"></i><strong>First Impression:</strong> Aromatic crushed Tellicherry black pepper, toasted coriander seed, and fresh thyme crust.</li>
+                        <li><i class="bi bi-check2 text-champagne me-2" aria-hidden="true"></i><strong>Centerpiece:</strong> Tender medium-rare lamb rack finished tableside with warm saffron-cardamom jus from a brushed brass pourer.</li>
+                        <li><i class="bi bi-check2 text-champagne me-2" aria-hidden="true"></i><strong>Accompaniments:</strong> Honey-glazed heirloom baby carrots, crispy shallots, and flaky saffron paratha.</li>
+                    </ul>
+                    <p class="small text-cream mb-0">
+                        Tip: Mention <em>"Raan-e-Abhi Chef's Special"</em> in your reservation request to ensure availability for your seating.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-ivory" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-champagne" id="reserveSpecialBtn" data-bs-dismiss="modal">
+                        Reserve for This Dish <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS (Popper included) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Custom Vanilla JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
